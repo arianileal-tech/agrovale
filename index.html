@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Eco<span>Agro</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#praticas">Práticas</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>O Futuro da Alimentação é Sustentável</h1>
+            <p>Cultivando a terra com respeito à natureza, garantindo recursos para as próximas gerações.</p>
+            <a href="#praticas" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="praticas" class="section">
+        <h2>Práticas Sustentáveis</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Rotação de Culturas</h3>
+                <p>Alternar as espécies plantadas para manter o solo fértil e reduzir pragas naturalmente.</p>
+            </div>
+            <div class="card">
+                <h3>Gestão da Água</h3>
+                <p>Uso de irrigação gota a gota e captação de água da chuva para evitar o desperdício.</p>
+            </div>
+            <div class="card">
+                <h3>Adubação Orgânica</h3>
+                <p>Substituição de fertilizantes químicos por compostagem e nutrientes naturais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="section bg-light">
+        <h2>Por que escolher a Sustentabilidade?</h2>
+        <div class="beneficios-container">
+            <div class="beneficio-item">
+                <strong>Preservação da Biodiversidade:</strong> Protege insetos polinizadores e a fauna local.
+            </div>
+            <div class="beneficio-item">
+                <strong>Combate às Mudanças Climáticas:</strong> Solos saudáveis sequestram mais carbono da atmosfera.
+            </div>
+            <div class="beneficio-item">
+                <strong>Alimentos Mais Saudáveis:</strong> Produtos livres de excesso de agroquímicos para a sua mesa.
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section">
+        <h2>Entre em Contato</h2>
+        <p>Quer saber como transformar sua produção ou apoiar o projeto? Mande uma mensagem!</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso! (Simulação)');">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro. Desenvolvido para um futuro mais verde.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
